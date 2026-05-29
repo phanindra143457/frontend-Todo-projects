@@ -1,0 +1,20 @@
+{
+  "todos": [
+    {
+      "text": "project",
+      "completed": false,
+      "id": "o91lCE8ytRw"
+    },
+    {
+      "text": "phani",
+      "completed": false,
+      "id": "UeMoKH1f8Us"
+    },
+    {
+      "text": "chinni",
+      "completed": false,
+      "id": "ZzX36BCKNv4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
